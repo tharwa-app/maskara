@@ -1,0 +1,14 @@
+body.admin{background:#f6f3ea}
+.admin-head{display:flex;gap:1.5rem;align-items:center;background:var(--green);color:#fff;padding:.6rem 1.2rem}.admin-head a,.admin-head .linkbtn{color:#f7e4b4}.admin-head a{margin-inline-start:auto}
+.admin-nav{display:flex;gap:.3rem;overflow-x:auto;background:#fff;border-bottom:1px solid var(--line);padding:.5rem 1rem}.admin-nav a{white-space:nowrap;text-decoration:none;padding:.35rem .9rem;border-radius:99px}.admin-nav a[aria-current]{background:var(--green);color:#fff}
+.admin-main{width:min(1150px,100% - 2rem);margin:1.5rem auto 4rem}
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:1rem}
+.admin table{width:100%;border-collapse:collapse;font-size:.95rem}.admin th,.admin td{padding:.55rem .7rem;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}.admin th{background:var(--beige)}
+.variants-table input:not([type=checkbox]){min-width:105px}.variants-table input[type=date]{min-width:150px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;margin-bottom:1rem}.stats div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem}.stats span,.stats small{display:block;color:var(--muted)}.stats strong{font-size:1.6rem;color:var(--green)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:1rem}
+.chart{display:flex;gap:4px;list-style:none;padding:0;height:170px;direction:ltr}.chart li{flex:1;display:flex;flex-direction:column;align-items:center;font-size:.75rem}.chart svg{width:100%;flex:1;fill:var(--green-2);border-bottom:1px solid var(--line);min-height:0}
+.status{display:inline-block;padding:0 .7rem;border-radius:99px;background:var(--beige);font-weight:700;font-size:.85rem}.s-new{background:#fdf0c8}.s-delivered{background:#d9f0dc}.s-cancelled{background:#f8dcd8}
+.images{display:flex;flex-wrap:wrap;gap:1rem;margin-bottom:1rem}.images figure{margin:0;text-align:center}.images img{width:120px;height:120px;object-fit:cover;border-radius:12px}
+.inline{display:inline}.danger-btn{background:var(--red);border-color:var(--red)}.danger-btn:hover{background:#7d2218}
+.login{max-width:380px}
